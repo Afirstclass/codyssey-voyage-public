@@ -1,0 +1,1424 @@
+{
+  "zoom": [
+    {
+      "image": "assets/zoom/01.webp",
+      "answer": "스폰지밥",
+      "focus": {
+        "x": 0.73,
+        "y": 0.98,
+        "scale": 6.5
+      },
+      "focus2": {
+        "x": 0.73,
+        "y": 0.98,
+        "scale": 5.5
+      },
+      "focus3": {
+        "x": 0.73,
+        "y": 0.98,
+        "scale": 4
+      }
+    },
+    {
+      "image": "assets/zoom/02.webp",
+      "answer": "유재석",
+      "focus": {
+        "x": 0.59,
+        "y": 0.69,
+        "scale": 4
+      },
+      "focus3": {
+        "x": 0.63,
+        "y": 0.03,
+        "scale": 5.5
+      }
+    },
+    {
+      "image": "assets/zoom/03.webp",
+      "answer": "파이썬, python",
+      "focus": {
+        "x": 0.5,
+        "y": 0.22,
+        "scale": 9.5
+      },
+      "focus2": {
+        "x": 0.41,
+        "y": 0.13,
+        "scale": 5.2
+      },
+      "focus3": {
+        "x": 0.61,
+        "y": 0.5,
+        "scale": 2.9
+      }
+    },
+    {
+      "image": "assets/zoom/04.jpg",
+      "answer": "리눅스, Linux",
+      "focus": {
+        "x": 0.72,
+        "y": 0.07,
+        "scale": 4
+      },
+      "focus2": {
+        "x": 0.74,
+        "y": 0.77,
+        "scale": 5.5
+      },
+      "focus3": {
+        "x": 0.57,
+        "y": 0.32,
+        "scale": 10
+      }
+    },
+    {
+      "image": "assets/zoom/05.png",
+      "answer": "도커, docker",
+      "focus": {
+        "x": 0.65,
+        "y": 0.75,
+        "scale": 4
+      },
+      "focus2": {
+        "x": 0.52,
+        "y": 0.49,
+        "scale": 4.5
+      },
+      "focus3": {
+        "x": 0.68,
+        "y": 0.48,
+        "scale": 5.5
+      }
+    },
+    {
+      "image": "assets/zoom/06.png",
+      "answer": "깃허브, github",
+      "focus": {
+        "x": 0.71,
+        "y": 0.38,
+        "scale": 6
+      },
+      "focus2": {
+        "x": 0.39,
+        "y": 0.85,
+        "scale": 5.5
+      },
+      "focus3": {
+        "x": 0.38,
+        "y": 0.26,
+        "scale": 3.5
+      }
+    },
+    {
+      "image": "assets/zoom/07.jpg",
+      "answer": "카리나",
+      "focus": {
+        "x": 0.66,
+        "y": 0.76,
+        "scale": 5
+      },
+      "focus2": {
+        "x": 0.63,
+        "y": 0.09,
+        "scale": 6.5
+      },
+      "focus3": {
+        "x": 0.56,
+        "y": 0.63,
+        "scale": 1.5
+      }
+    },
+    {
+      "image": "assets/zoom/08.webp",
+      "answer": "김두현 학장님",
+      "focus": {
+        "x": 0.43,
+        "y": 0.82,
+        "scale": 9
+      },
+      "focus2": {
+        "x": 0.45,
+        "y": 0.47,
+        "scale": 5
+      },
+      "focus3": {
+        "x": 0.56,
+        "y": 0.44,
+        "scale": 2.7
+      }
+    }
+  ],
+  "song": [
+    {
+      "audio": "assets/song/01.mp3",
+      "start": 0.1,
+      "highlight": 14,
+      "answer": "카카오톡 알림",
+      "image": "assets/song/01.png"
+    },
+    {
+      "audio": "assets/song/02.mp3",
+      "start": 0.2,
+      "highlight": 13,
+      "answer": "디스코드 알림",
+      "image": "assets/song/02.png"
+    },
+    {
+      "audio": "assets/song/anthem.mp3",
+      "start": 0.2,
+      "highlight": 46.5,
+      "answer": "애국가",
+      "image": "assets/song/anthem.png"
+    },
+    {
+      "audio": "assets/song/eomeona.mp3",
+      "start": 0.5,
+      "highlight": 47.5,
+      "answer": "어머나 - 장윤정"
+    },
+    {
+      "audio": "assets/song/03.mp3",
+      "start": 0.4,
+      "highlight": 58,
+      "answer": "Gee - 소녀시대",
+      "image": "assets/song/03.jpg"
+    },
+    {
+      "audio": "assets/song/04.mp3",
+      "start": 0.3,
+      "highlight": 66,
+      "answer": "강남스타일 - PSY",
+      "image": "assets/song/04.jpg"
+    },
+    {
+      "audio": "assets/song/05.mp3",
+      "start": 0.8,
+      "highlight": 55,
+      "answer": "벚꽃엔딩 - 버스커버스커",
+      "image": "assets/song/05.jpg"
+    },
+    {
+      "audio": "assets/song/06.mp3",
+      "start": 0.2,
+      "highlight": 135,
+      "answer": "APT. - 로제, 브루노마스",
+      "image": "assets/song/06.jpg"
+    },
+    {
+      "audio": "assets/song/07.mp3",
+      "start": 0.1,
+      "highlight": 119,
+      "answer": "Golden - HUNTR/X",
+      "image": "assets/song/07.jpg"
+    },
+    {
+      "audio": "assets/song/08.mp3",
+      "start": 0.1,
+      "highlight": 48,
+      "answer": "Hype Boy - NewJeans",
+      "image": "assets/song/08.jpg"
+    },
+    {
+      "audio": "assets/song/09.mp3",
+      "start": 0,
+      "highlight": 194,
+      "answer": "All I Want for Christmas Is You - 머라이어 캐리",
+      "image": "assets/song/09.jpg"
+    }
+  ],
+  "charades": [
+    {
+      "category": "동물",
+      "word": "코끼리"
+    },
+    {
+      "category": "동물",
+      "word": "원숭이"
+    },
+    {
+      "category": "동물",
+      "word": "펭귄"
+    },
+    {
+      "category": "동물",
+      "word": "캥거루"
+    },
+    {
+      "category": "동물",
+      "word": "기린"
+    },
+    {
+      "category": "동물",
+      "word": "고릴라"
+    },
+    {
+      "category": "동물",
+      "word": "뱀"
+    },
+    {
+      "category": "동물",
+      "word": "개구리"
+    },
+    {
+      "category": "동물",
+      "word": "독수리"
+    },
+    {
+      "category": "동물",
+      "word": "토끼"
+    },
+    {
+      "category": "동물",
+      "word": "닭"
+    },
+    {
+      "category": "동물",
+      "word": "오리"
+    },
+    {
+      "category": "동물",
+      "word": "사자"
+    },
+    {
+      "category": "동물",
+      "word": "곰"
+    },
+    {
+      "category": "동물",
+      "word": "악어"
+    },
+    {
+      "category": "동물",
+      "word": "문어"
+    },
+    {
+      "category": "동물",
+      "word": "거북이"
+    },
+    {
+      "category": "동물",
+      "word": "나비"
+    },
+    {
+      "category": "동물",
+      "word": "고양이"
+    },
+    {
+      "category": "동물",
+      "word": "강아지"
+    },
+    {
+      "category": "스포츠",
+      "word": "볼링"
+    },
+    {
+      "category": "스포츠",
+      "word": "양궁"
+    },
+    {
+      "category": "스포츠",
+      "word": "수영"
+    },
+    {
+      "category": "스포츠",
+      "word": "축구"
+    },
+    {
+      "category": "스포츠",
+      "word": "농구"
+    },
+    {
+      "category": "스포츠",
+      "word": "야구"
+    },
+    {
+      "category": "스포츠",
+      "word": "골프"
+    },
+    {
+      "category": "스포츠",
+      "word": "탁구"
+    },
+    {
+      "category": "스포츠",
+      "word": "테니스"
+    },
+    {
+      "category": "스포츠",
+      "word": "배드민턴"
+    },
+    {
+      "category": "스포츠",
+      "word": "복싱"
+    },
+    {
+      "category": "스포츠",
+      "word": "스키"
+    },
+    {
+      "category": "스포츠",
+      "word": "서핑"
+    },
+    {
+      "category": "스포츠",
+      "word": "펜싱"
+    },
+    {
+      "category": "스포츠",
+      "word": "역도"
+    },
+    {
+      "category": "스포츠",
+      "word": "피겨스케이팅"
+    },
+    {
+      "category": "스포츠",
+      "word": "태권도"
+    },
+    {
+      "category": "스포츠",
+      "word": "씨름"
+    },
+    {
+      "category": "스포츠",
+      "word": "승마"
+    },
+    {
+      "category": "스포츠",
+      "word": "마라톤"
+    },
+    {
+      "category": "직업",
+      "word": "소방관"
+    },
+    {
+      "category": "직업",
+      "word": "경찰관"
+    },
+    {
+      "category": "직업",
+      "word": "의사"
+    },
+    {
+      "category": "직업",
+      "word": "요리사"
+    },
+    {
+      "category": "직업",
+      "word": "지휘자"
+    },
+    {
+      "category": "직업",
+      "word": "마술사"
+    },
+    {
+      "category": "직업",
+      "word": "미용사"
+    },
+    {
+      "category": "직업",
+      "word": "사진작가"
+    },
+    {
+      "category": "직업",
+      "word": "택배 기사"
+    },
+    {
+      "category": "직업",
+      "word": "심판"
+    },
+    {
+      "category": "직업",
+      "word": "발레리나"
+    },
+    {
+      "category": "직업",
+      "word": "비행기 조종사(파일럿)"
+    },
+    {
+      "category": "직업",
+      "word": "치과의사"
+    },
+    {
+      "category": "직업",
+      "word": "가수"
+    },
+    {
+      "category": "직업",
+      "word": "화가"
+    },
+    {
+      "category": "직업",
+      "word": "우체부"
+    },
+    {
+      "category": "직업",
+      "word": "바리스타"
+    },
+    {
+      "category": "직업",
+      "word": "경비원"
+    },
+    {
+      "category": "직업",
+      "word": "농부"
+    },
+    {
+      "category": "직업",
+      "word": "어부"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "라면"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "수박"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "아이스크림"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "치킨"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "떡볶이"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "솜사탕"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "옥수수"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "바나나"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "핫도그"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "냉면"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "피자"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "꽃게"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "김밥"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "팝콘"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "사과"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "레몬"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "국(스프)"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "빙수"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "풍선껌"
+    },
+    {
+      "category": "음식 먹기",
+      "word": "꼬치"
+    },
+    {
+      "category": "일상 행동",
+      "word": "양치질"
+    },
+    {
+      "category": "일상 행동",
+      "word": "다림질"
+    },
+    {
+      "category": "일상 행동",
+      "word": "세수"
+    },
+    {
+      "category": "일상 행동",
+      "word": "머리 감기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "화장하기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "면도"
+    },
+    {
+      "category": "일상 행동",
+      "word": "빨래 널기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "설거지"
+    },
+    {
+      "category": "일상 행동",
+      "word": "청소기 돌리기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "이불 개기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "넥타이 매기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "신발 끈 묶기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "셀카 찍기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "하품"
+    },
+    {
+      "category": "일상 행동",
+      "word": "기지개"
+    },
+    {
+      "category": "일상 행동",
+      "word": "줄 서기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "우산 쓰기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "장보기"
+    },
+    {
+      "category": "일상 행동",
+      "word": "운전"
+    },
+    {
+      "category": "일상 행동",
+      "word": "알람 끄기"
+    },
+    {
+      "category": "탈것",
+      "word": "자전거"
+    },
+    {
+      "category": "탈것",
+      "word": "헬리콥터"
+    },
+    {
+      "category": "탈것",
+      "word": "오토바이"
+    },
+    {
+      "category": "탈것",
+      "word": "비행기"
+    },
+    {
+      "category": "탈것",
+      "word": "잠수함"
+    },
+    {
+      "category": "탈것",
+      "word": "스케이트보드"
+    },
+    {
+      "category": "탈것",
+      "word": "말 타기"
+    },
+    {
+      "category": "탈것",
+      "word": "엘리베이터"
+    },
+    {
+      "category": "탈것",
+      "word": "에스컬레이터"
+    },
+    {
+      "category": "탈것",
+      "word": "로켓"
+    },
+    {
+      "category": "탈것",
+      "word": "기차"
+    },
+    {
+      "category": "탈것",
+      "word": "카누"
+    },
+    {
+      "category": "탈것",
+      "word": "롤러코스터"
+    },
+    {
+      "category": "탈것",
+      "word": "낙하산"
+    },
+    {
+      "category": "탈것",
+      "word": "썰매"
+    },
+    {
+      "category": "탈것",
+      "word": "지하철"
+    },
+    {
+      "category": "탈것",
+      "word": "열기구"
+    },
+    {
+      "category": "탈것",
+      "word": "버스"
+    },
+    {
+      "category": "탈것",
+      "word": "킥보드"
+    },
+    {
+      "category": "탈것",
+      "word": "요트"
+    },
+    {
+      "category": "악기",
+      "word": "드럼"
+    },
+    {
+      "category": "악기",
+      "word": "바이올린"
+    },
+    {
+      "category": "악기",
+      "word": "피아노"
+    },
+    {
+      "category": "악기",
+      "word": "기타"
+    },
+    {
+      "category": "악기",
+      "word": "트럼펫"
+    },
+    {
+      "category": "악기",
+      "word": "하모니카"
+    },
+    {
+      "category": "악기",
+      "word": "탬버린"
+    },
+    {
+      "category": "악기",
+      "word": "첼로"
+    },
+    {
+      "category": "악기",
+      "word": "플루트"
+    },
+    {
+      "category": "악기",
+      "word": "색소폰"
+    },
+    {
+      "category": "악기",
+      "word": "트라이앵글"
+    },
+    {
+      "category": "악기",
+      "word": "장구"
+    },
+    {
+      "category": "악기",
+      "word": "꽹과리"
+    },
+    {
+      "category": "악기",
+      "word": "하프"
+    },
+    {
+      "category": "악기",
+      "word": "실로폰"
+    },
+    {
+      "category": "악기",
+      "word": "캐스터네츠"
+    },
+    {
+      "category": "악기",
+      "word": "아코디언"
+    },
+    {
+      "category": "악기",
+      "word": "리코더"
+    },
+    {
+      "category": "악기",
+      "word": "심벌즈"
+    },
+    {
+      "category": "악기",
+      "word": "북"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "줄넘기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "팽이치기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "제기차기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "술래잡기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "가위바위보"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "숨바꼭질"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "공기놀이"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "딱지치기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "윷놀이"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "투호"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "연날리기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "비석치기"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "무궁화 꽃이 피었습니다"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "닭싸움"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "림보"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "다트"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "젠가"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "시소"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "그네"
+    },
+    {
+      "category": "놀이·게임",
+      "word": "미끄럼틀"
+    },
+    {
+      "category": "감정·표정",
+      "word": "깜짝 놀람"
+    },
+    {
+      "category": "감정·표정",
+      "word": "졸림"
+    },
+    {
+      "category": "감정·표정",
+      "word": "화남"
+    },
+    {
+      "category": "감정·표정",
+      "word": "슬픔"
+    },
+    {
+      "category": "감정·표정",
+      "word": "기쁨"
+    },
+    {
+      "category": "감정·표정",
+      "word": "부끄러움"
+    },
+    {
+      "category": "감정·표정",
+      "word": "무서움"
+    },
+    {
+      "category": "감정·표정",
+      "word": "배고픔"
+    },
+    {
+      "category": "감정·표정",
+      "word": "배부름"
+    },
+    {
+      "category": "감정·표정",
+      "word": "추움"
+    },
+    {
+      "category": "감정·표정",
+      "word": "더움"
+    },
+    {
+      "category": "감정·표정",
+      "word": "지루함"
+    },
+    {
+      "category": "감정·표정",
+      "word": "감동"
+    },
+    {
+      "category": "감정·표정",
+      "word": "질투"
+    },
+    {
+      "category": "감정·표정",
+      "word": "설렘"
+    },
+    {
+      "category": "감정·표정",
+      "word": "당황"
+    },
+    {
+      "category": "감정·표정",
+      "word": "억울함"
+    },
+    {
+      "category": "감정·표정",
+      "word": "긴장"
+    },
+    {
+      "category": "감정·표정",
+      "word": "피곤함"
+    },
+    {
+      "category": "감정·표정",
+      "word": "아픔"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "슈퍼맨"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "타이타닉"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "스파이더맨"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "해리포터"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "터미네이터"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "아이언맨"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "엘사"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "피노키오"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "좀비"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "드라큘라"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "헐크"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "캡틴 아메리카"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "미라"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "인어공주"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "피터팬"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "오징어 게임"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "킹콩"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "쿵푸팬더"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "매트릭스"
+    },
+    {
+      "category": "영화·캐릭터",
+      "word": "토르"
+    },
+    {
+      "category": "속담",
+      "word": "원숭이도 나무에서 떨어진다"
+    },
+    {
+      "category": "속담",
+      "word": "소 잃고 외양간 고친다"
+    },
+    {
+      "category": "속담",
+      "word": "누워서 떡 먹기"
+    },
+    {
+      "category": "속담",
+      "word": "하늘의 별 따기"
+    },
+    {
+      "category": "속담",
+      "word": "그림의 떡"
+    },
+    {
+      "category": "속담",
+      "word": "등잔 밑이 어둡다"
+    },
+    {
+      "category": "속담",
+      "word": "금강산도 식후경"
+    },
+    {
+      "category": "속담",
+      "word": "낮말은 새가 듣고 밤말은 쥐가 듣는다"
+    },
+    {
+      "category": "속담",
+      "word": "가는 날이 장날"
+    },
+    {
+      "category": "속담",
+      "word": "바늘 도둑이 소도둑 된다"
+    },
+    {
+      "category": "속담",
+      "word": "고래 싸움에 새우 등 터진다"
+    },
+    {
+      "category": "속담",
+      "word": "개구리 올챙이 적 생각 못 한다"
+    },
+    {
+      "category": "속담",
+      "word": "발 없는 말이 천 리 간다"
+    },
+    {
+      "category": "속담",
+      "word": "우물 안 개구리"
+    },
+    {
+      "category": "속담",
+      "word": "닭 쫓던 개 지붕 쳐다본다"
+    },
+    {
+      "category": "속담",
+      "word": "꿩 먹고 알 먹고"
+    },
+    {
+      "category": "속담",
+      "word": "지렁이도 밟으면 꿈틀한다"
+    },
+    {
+      "category": "속담",
+      "word": "호랑이도 제 말 하면 온다"
+    },
+    {
+      "category": "속담",
+      "word": "사공이 많으면 배가 산으로 간다"
+    },
+    {
+      "category": "속담",
+      "word": "콩 심은 데 콩 나고 팥 심은 데 팥 난다"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "강남스타일"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "Gee"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "Tell Me"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "쏘리쏘리"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "링딩동"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "빠빠빠"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "TT"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "아무노래"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "아브라카다브라"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "Hype Boy"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "마카레나"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "YMCA"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "문워크"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "로봇 춤"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "셔플 댄스"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "탱고"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "왈츠"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "비보잉"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "강강술래"
+    },
+    {
+      "category": "춤·노래 안무",
+      "word": "탭댄스"
+    },
+    {
+      "category": "놀이공원",
+      "word": "트램펄린"
+    },
+    {
+      "category": "놀이공원",
+      "word": "회전목마"
+    },
+    {
+      "category": "놀이공원",
+      "word": "범퍼카"
+    },
+    {
+      "category": "놀이공원",
+      "word": "바이킹"
+    },
+    {
+      "category": "놀이공원",
+      "word": "자이로드롭"
+    },
+    {
+      "category": "놀이공원",
+      "word": "대관람차"
+    },
+    {
+      "category": "놀이공원",
+      "word": "귀신의 집"
+    },
+    {
+      "category": "놀이공원",
+      "word": "커피잔"
+    },
+    {
+      "category": "놀이공원",
+      "word": "후룸라이드"
+    },
+    {
+      "category": "놀이공원",
+      "word": "회전그네"
+    },
+    {
+      "category": "놀이공원",
+      "word": "미니 기차"
+    },
+    {
+      "category": "놀이공원",
+      "word": "거울의 집"
+    },
+    {
+      "category": "놀이공원",
+      "word": "머리띠"
+    },
+    {
+      "category": "놀이공원",
+      "word": "츄러스"
+    },
+    {
+      "category": "놀이공원",
+      "word": "풍선"
+    },
+    {
+      "category": "놀이공원",
+      "word": "퍼레이드"
+    },
+    {
+      "category": "놀이공원",
+      "word": "인형 탈"
+    },
+    {
+      "category": "놀이공원",
+      "word": "매표소"
+    },
+    {
+      "category": "놀이공원",
+      "word": "사격 게임"
+    },
+    {
+      "category": "놀이공원",
+      "word": "놀이기구 줄서기"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "부채"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "가위"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "망치"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "칫솔"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "다리미"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "빗자루"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "손톱깎이"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "지우개"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "스테이플러"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "줄자"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "드라이버"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "톱"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "국자"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "뒤집개"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "병따개"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "휴지"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "옷걸이"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "돋보기"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "손전등"
+    },
+    {
+      "category": "생활용품·도구",
+      "word": "체중계"
+    }
+  ],
+  "ox": [
+    {
+      "text": "퍼실리테이터 스폰지밥은 오늘 아침으로 스파게티를 먹었다",
+      "answer": "X"
+    },
+    {
+      "text": "최초로 기록된 컴퓨터 버그는 실제 나방이었다",
+      "answer": "O",
+      "note": "1947년 하버드 마크 II 계전기에서 나방이 발견되어 일지에 붙여졌다"
+    },
+    {
+      "text": "펭귄은 무릎이 있다",
+      "answer": "O",
+      "note": "깃털과 몸통 속에 숨어 있어 겉으로 안 보일 뿐이다"
+    },
+    {
+      "text": "파이썬이라는 이름은 뱀에서 따왔다",
+      "answer": "X",
+      "note": "영국 코미디 '몬티 파이선'에서 따왔다"
+    },
+    {
+      "text": "세계 최초의 프로그래머로 불리는 사람은 에이다 러브레이스다",
+      "answer": "O",
+      "note": "19세기 해석기관을 위한 알고리즘을 썼다"
+    },
+    {
+      "text": "구글의 첫 저장 장치는 레고 블록으로 만든 케이스에 들어 있었다",
+      "answer": "O",
+      "note": "1996년 스탠퍼드 대학원생 시절 하드디스크 10개를 레고 케이스에 담았다"
+    },
+    {
+      "text": "이모지(emoji)는 영어 emotion에서 유래한 말이다",
+      "answer": "X",
+      "note": "일본어 絵(그림)+文字(문자)에서 왔다"
+    },
+    {
+      "text": "고양이는 단맛을 느낄 수 있다",
+      "answer": "X",
+      "note": "단맛 수용체 유전자가 망가져 있어 단맛을 못 느낀다"
+    },
+    {
+      "text": "QR코드는 일본 회사가 개발했다",
+      "answer": "O",
+      "note": "1994년 덴소 웨이브가 개발했다"
+    },
+    {
+      "text": "세계 최초의 웹캠은 커피포트를 지켜보려고 만들었다",
+      "answer": "O",
+      "note": "1991년 케임브리지 대학 연구실에서 커피가 남았는지 자리에서 보려고 만들었다"
+    },
+    {
+      "text": "Wi-Fi는 Wireless Fidelity의 줄임말이다",
+      "answer": "X",
+      "note": "약어가 아니라 마케팅용으로 지은 이름이다"
+    },
+    {
+      "text": "구글이라는 이름은 큰 수 단위 '구골(googol)'에서 따왔다",
+      "answer": "O",
+      "note": "구골은 10의 100제곱이다"
+    }
+  ],
+  "oxRevival": [
+    {
+      "text": "1바이트는 8비트다",
+      "answer": "O",
+      "note": "현대 컴퓨터의 표준 단위다"
+    },
+    {
+      "text": "오디세우스의 고향은 트로이다",
+      "answer": "X",
+      "note": "고향은 이타카, 트로이는 전쟁을 치른 곳이다"
+    }
+  ]
+}

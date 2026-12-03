@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "property-based-testing@trailofbits": true,
+    "spec-to-code-compliance@trailofbits": true
+  }
+}
